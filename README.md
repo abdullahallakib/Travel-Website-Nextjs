@@ -6,7 +6,7 @@ Here is a professional GitHub README file for your travel website project:
 
 A fully responsive and visually captivating travel website built with **Next.js** and **Tailwind CSS**, designed to inspire and simplify travel planning. The website includes a wide range of features like booking functionality, user authentication, and customizable themes for a seamless user experience.
 
-### Live Link:  [Live Demo Link](https://travel-app-rho-blush.vercel.app/)
+### Live Link:  [Live Demo Link](https://travelapp-digontonexus.vercel.app/)
 
 ## 🚀 Features
 
@@ -91,7 +91,7 @@ A fully responsive and visually captivating travel website built with **Next.js*
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/coderskamrul/Travel-Website-Nextjs.git
+   git clone https://github.com/abdullahallakib/Travel-Website-Nextjs.git
    cd travel-website
    ```
 2. Install dependencies:
