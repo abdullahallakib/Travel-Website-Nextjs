@@ -100,7 +100,7 @@ export default function Footer() {
 
         <div className="mt-8 pt-8 border-t border-gray-800 text-center">
           <p className="text-sm">
-            © {currentYear} TravelNestle. All rights reserved By Hmd Kamrul.
+            © {currentYear} Digonto Nexus. All Rights Reserved. Built by Md. Abdullah.
           </p>
         </div>
       </div>
